@@ -1,0 +1,196 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+
+    background:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.35)),
+    url("images/background.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px  20px;
+
+    overflow-y: auto;
+}
+
+.overlay{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+
+    max-width:900px;
+    width:100%;
+
+    background:rgba(255,255,255,0.35);
+
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border:1px solid rgba(255,255,255,0.4);
+
+    border-radius:25px;
+
+    padding:50px;
+
+    color:rgb(251, 251, 248);
+
+    box-shadow:0 10px 40px rgba(0,0,0,.25);
+
+    animation:fadeUp 1.2s ease;
+}
+
+h1{
+
+    font-family:'Great Vibes',cursive;
+
+    text-align:center;
+
+    font-size:80px;
+
+    color:#b8860b;
+
+    font-weight: normal;
+
+    margin-bottom:15px;
+}
+
+h1 span{
+    font-size: 70px;
+    color:#c89b3c;
+
+}
+
+h2{
+
+    text-align:center;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+
+    letter-spacing:1px;
+
+    color:#444;
+}
+
+hr{
+    margin:40px auto 20px;
+    width:60%;
+    border:none;
+    border-top:1px solid rgba(184,134,11,.4);
+}
+
+.signature{
+    text-align:center;
+    font-family:'Great Vibes',cursive;
+    font-size:42px;
+    color:#b8860b;
+}
+
+.line{
+
+    width:120px;
+
+    height:4px;
+
+    background:#FFD86B;
+
+    margin:auto;
+
+    border-radius:10px;
+
+    margin-bottom:35px;
+}
+
+.message{
+
+    font-size:18px;
+
+    line-height:2;
+
+    text-align:justify;
+
+    color:#333;
+}
+
+.message p{
+
+    margin-bottom:20px;
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.card{
+
+padding:30px;
+
+}
+
+h1{
+
+font-size:48px;
+
+}
+
+.message{
+
+font-size:16px;
+
+}
+
+}
+
+.message p{
+    opacity:0;
+    transform:translateY(20px);
+    animation:fadeUp .8s ease forwards;
+}
+
+.message p:nth-child(1){animation-delay:.2s;}
+.message p:nth-child(2){animation-delay:.4s;}
+.message p:nth-child(3){animation-delay:.6s;}
+.message p:nth-child(4){animation-delay:.8s;}
+.message p:nth-child(5){animation-delay:1s;}
+.message p:nth-child(6){animation-delay:1.2s;}
+.message p:nth-child(7){animation-delay:1.4s;}
+.message p:nth-child(8){animation-delay:1.6s;}
+.message p:nth-child(9){animation-delay:1.8s;}
+
+html{
+    scroll-behavior: smooth;
+}
